@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Əlaqə — NexTech Academy</title>
+<meta name="description" content="NexTech Academy ilə əlaqə saxlayın və ya kursa müraciət edin.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" class="brand-mark"> NexTech Academy</a>
+    <button class="nav-toggle" aria-label="Menyunu aç">☰</button>
+    <div class="navlinks">
+      <a href="index.html">Ana səhifə</a>
+      <a href="haqqimizda.html">Haqqımızda</a>
+      <a href="tedrislerimiz.html">Tədrislərimiz</a>
+      <a href="muellimlerimiz.html">Müəllimlərimiz</a>
+      <a href="elaqe.html" class="active">Əlaqə</a>
+      <a href="elaqe.html#form" class="cta">Müraciət et</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Əlaqə</p>
+    <h1>Bizimlə əlaqə saxlayın.</h1>
+    <p class="lede">Formu doldurun və ya birbaşa WhatsApp-da yazın — qısa müddətdə geri dönüş edəcəyik.</p>
+  </div>
+</div>
+
+<main>
+  <section>
+    <div class="wrap contact-grid">
+
+      <div id="form">
+        <h2>Müraciət forması</h2>
+
+        <!--
+          MVP QEYD: Bu form hazırda Formspree ünvanına göndərilir (pulsuz plan kifayətdir).
+          İstifadə üçün: https://formspree.io saytında qeydiyyatdan keçin, yeni form yaradın,
+          verilən "form ID"-ni aşağıdakı action sətrində YOUR_FORM_ID yerinə yazın.
+          Bundan sonra hər müraciət birbaşa sizin qeydiyyat zamanı göstərdiyiniz e-poçta gələcək.
+        -->
+        <form class="form-card" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="field">
+            <label for="name">Ad Soyad</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Telefon</label>
+            <input type="tel" id="phone" name="phone" placeholder="+994 XX XXX XX XX" required>
+          </div>
+          <div class="field">
+            <label for="email">E-poçt</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="field">
+            <label for="course">Maraqlanılan kurs</label>
+            <select id="course" name="course">
+              <option value="Texniki Dəstək">Texniki Dəstək</option>
+              <option value="Sistem Administratorluğu">Sistem Administratorluğu</option>
+              <option value="Bilmirəm / məsləhət istəyirəm">Bilmirəm / məsləhət istəyirəm</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Mesaj (istəyə görə)</label>
+            <textarea id="message" name="message" placeholder="Sualınız və ya əlavə qeydiniz"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Göndər</button>
+          <p class="form-note">Formu göndərdikdən sonra 24 saat ərzində sizinlə əlaqə saxlayacağıq.</p>
+        </form>
+      </div>
+
+      <div>
+        <h2>Digər əlaqə yolları</h2>
+        <ul class="contact-list">
+          <li>
+            <span class="ico">📱</span>
+            <div>
+              <b>WhatsApp</b>
+              <span>Sürətli cavab üçün birbaşa yazın</span>
+            </div>
+          </li>
+          <li>
+            <span class="ico">✉️</span>
+            <div>
+              <b>E-poçt</b>
+              <span>info@nextechacademy.az</span>
+            </div>
+          </li>
+          <li>
+            <span class="ico">📍</span>
+            <div>
+              <b>Bakı</b>
+              <span>Ünvan tezliklə əlavə olunacaq</span>
+            </div>
+          </li>
+        </ul>
+        <a href="https://wa.me/994000000000?text=Salam%2C%20kurslar%20haqq%C4%B1nda%20m%C9%99lumat%20almaq%20ist%C9%99yir%C9%99m" class="btn btn-whatsapp" style="margin-top:1.6rem; width:100%; text-align:center;" target="_blank" rel="noopener">WhatsApp-da yazın</a>
+        <p class="form-note" style="margin-top:.8rem;">Qeyd: WhatsApp nömrəsi hazırda yer tutucudur — real nömrənizi <code>elaqe.html</code> faylında <code>994000000000</code> yerinə yazın.</p>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" class="brand-mark"> NexTech Academy</a>
+        <span style="color:var(--muted); font-size:.88rem;">Bakıda peşəkar İT təhsili.</span>
+      </div>
+      <div class="footer-col">
+        <span class="lbl">Naviqasiya</span>
+        <a href="haqqimizda.html">Haqqımızda</a>
+        <a href="tedrislerimiz.html">Tədrislərimiz</a>
+        <a href="muellimlerimiz.html">Müəllimlərimiz</a>
+        <a href="elaqe.html">Əlaqə</a>
+      </div>
+      <div class="footer-col">
+        <span class="lbl">Əlaqə</span>
+        <a href="elaqe.html#form">Müraciət et</a>
+        <a href="#">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-note">NexTech Academy © 2026</div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

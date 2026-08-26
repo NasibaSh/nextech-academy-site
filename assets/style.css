@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+/* Deliberately a single fixed theme — the brand's own navy/gold identity,
+   not adapted to the visitor's OS light/dark preference. */
+:root{
+  --ink:#182430; --paper:#f7f4ee; --paper-raised:#ede7d9;
+  --accent:#b8842e; --accent-soft:#f1e3c8; --accent-ink:#7a5a1e;
+  --line:#ddd6c3; --muted:#6b6558;
+  --navy:#14202e; --navy-raised:#1b2c3e; --cream:#f0ead9; --cream-muted:#b9c2cb;
+  --shadow: 0 1px 2px rgba(20,32,46,0.07);
+}
+
+*{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; scroll-padding-top:4.5rem; }
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:'IBM Plex Sans', sans-serif; line-height:1.6; font-size:17px;
+}
+::selection{ background:var(--accent-soft); color:var(--accent-ink); }
+a{ color:var(--accent-ink); }
+img{ max-width:100%; display:block; }
+.wrap{ max-width:1100px; margin:0 auto; padding:0 1.6rem; }
+
+/* ---------- Top nav ---------- */
+.topnav{
+  position:sticky; top:0; z-index:50; background:var(--paper);
+  border-bottom:1px solid var(--line);
+}
+.topnav-inner{
+  max-width:1100px; margin:0 auto; padding:1rem 1.6rem;
+  display:flex; align-items:center; justify-content:space-between; gap:1.2rem; flex-wrap:wrap;
+}
+.brand{ display:flex; align-items:center; gap:.6rem; font-family:'IBM Plex Serif', serif; font-weight:600; font-size:1.05rem; letter-spacing:0; text-decoration:none; color:var(--ink); }
+.brand-mark{ height:2rem; width:auto; flex:none; }
+.navlinks{ display:flex; align-items:center; gap:1.7rem; flex-wrap:wrap; }
+.navlinks a{
+  font-family:'IBM Plex Sans',sans-serif; font-size:.92rem;
+  letter-spacing:.01em; color:var(--muted); text-decoration:none; font-weight:500;
+}
+.navlinks a:hover, .navlinks a.active{ color:var(--ink); }
+.navlinks a.cta{
+  background:var(--navy); color:var(--cream); padding:.6rem 1.15rem; border-radius:3px;
+  font-weight:600;
+}
+.navlinks a.cta:hover{ opacity:.88; color:var(--cream); }
+
+/* ---------- Hero ---------- */
+.hero{ background:var(--navy); color:var(--cream); padding:4.6rem 0 4rem; border-bottom:1px solid rgba(240,234,217,.08); }
+.hero-inner{ max-width:1100px; margin:0 auto; padding:0 1.6rem; }
+.hero .eyebrow{
+  font-family:'IBM Plex Sans', sans-serif; font-size:.82rem; 
+  letter-spacing:.01em; color:#d79a3c; font-weight:600; margin:0 0 1.1rem;
+}
+.hero h1{
+  font-family:'IBM Plex Serif', serif; font-weight:600; letter-spacing:-.005em;
+  font-size:clamp(2.2rem, 4.6vw, 3.35rem); line-height:1.15; margin:0 0 1.3rem; text-wrap:balance;
+  color:#faf7ef; max-width:17ch;
+}
+.hero h1 em{ font-style:italic; color:#d79a3c; }
+.hero p.lede{ font-size:1.15rem; color:var(--cream-muted); max-width:52ch; margin:0 0 2rem; font-family:'IBM Plex Serif', serif; }
+.hero-ctas{ display:flex; gap:1rem; flex-wrap:wrap; }
+.status-row{ display:flex; flex-wrap:wrap; gap:1.6rem; margin-top:2.6rem; padding-top:1.8rem; border-top:1px solid rgba(240,234,217,.14); }
+.status-row .stat b{ display:block; font-family:'IBM Plex Serif',serif; font-size:1.15rem; color:#faf7ef; font-weight:600; }
+.status-row .stat span{ font-size:.82rem; color:var(--cream-muted); }
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-block; font-family:'IBM Plex Sans',sans-serif; font-weight:600; font-size:.95rem;
+  padding:.8rem 1.5rem; border-radius:3px; text-decoration:none; border:1px solid transparent;
+  cursor:pointer;
+}
+.btn-primary{ background:var(--accent); color:#241804; }
+.btn-primary:hover{ opacity:.92; color:#241804; }
+.btn-ghost{ background:transparent; color:var(--cream); border-color:rgba(240,234,217,.4); }
+.btn-ghost:hover{ background:rgba(240,234,217,.08); color:var(--cream); }
+.btn-outline{ background:transparent; color:var(--ink); border-color:var(--ink); }
+.btn-outline:hover{ background:var(--paper-raised); }
+.btn-whatsapp{ background:#1f7a4d; color:#fff; }
+.btn-whatsapp:hover{ opacity:.9; color:#fff; }
+
+/* ---------- Generic section chrome ---------- */
+section{ padding:4rem 0; scroll-margin-top:4.5rem; }
+section.tight{ padding-top:2.6rem; }
+section.alt{ background:var(--paper-raised); }
+.eyebrow{
+  font-family:'IBM Plex Sans', sans-serif; font-size:.8rem; 
+  letter-spacing:.01em; color:var(--accent-ink); font-weight:600; margin:0 0 .7rem;
+}
+h2{
+  font-family:'IBM Plex Serif', serif; font-size:1.85rem; font-weight:600;
+  letter-spacing:-.003em; margin:0 0 1.1rem; text-wrap:balance;
+}
+h3{ font-family:'IBM Plex Serif', serif; font-size:1.22rem; font-weight:600; margin:0 0 .55rem; }
+p{ margin:0 0 1rem; max-width:68ch; }
+p:last-child{ margin-bottom:0; }
+.lede{ font-size:1.07rem; color:var(--muted); max-width:64ch; }
+.section-divider{ border:none; border-top:1px solid var(--line); margin:0; }
+
+/* ---------- Cards ---------- */
+.cards{ display:grid; grid-template-columns:1fr 1fr; gap:0; margin-top:1.8rem; border-top:1px solid var(--line); border-left:1px solid var(--line); }
+.cards.three{ grid-template-columns:repeat(3,1fr); }
+@media (max-width:760px){ .cards, .cards.three{ grid-template-columns:1fr; } }
+.card{
+  background:var(--paper); border-right:1px solid var(--line); border-bottom:1px solid var(--line);
+  padding:1.7rem 1.7rem 1.8rem;
+}
+section.alt .card{ background:var(--paper); }
+.card h3{ display:flex; align-items:center; justify-content:space-between; gap:.5rem; }
+.card p{ margin:0; color:var(--muted); font-size:.95rem; }
+.card a.link{
+  display:inline-block; margin-top:1.1rem; font-family:'IBM Plex Sans',sans-serif; font-size:.85rem;
+  font-weight:600; letter-spacing:.01em; color:var(--accent-ink); text-decoration:none;
+  border-bottom:1px solid var(--accent-ink); padding-bottom:1px;
+}
+.tagpill{
+  font-family:'IBM Plex Sans', sans-serif; font-size:.72rem; 
+  letter-spacing:.01em; color:var(--muted); border:1px solid var(--line);
+  padding:.22rem .6rem; border-radius:3px; white-space:nowrap; font-weight:600;
+}
+
+/* ---------- Course meta ---------- */
+.meta-row{ display:flex; flex-wrap:wrap; gap:.5rem; margin:1rem 0 1.2rem; }
+.meta-pill{
+  font-family:'IBM Plex Sans', sans-serif; font-size:.8rem; font-weight:600;
+  padding:.32rem .7rem; border-radius:3px; background:var(--paper-raised);
+  border:1px solid var(--line); color:var(--ink);
+}
+section.alt .meta-pill{ background:var(--paper); }
+
+/* ---------- Teacher placeholder cards ---------- */
+.avatar-placeholder{
+  width:100%; aspect-ratio:1; background:var(--paper-raised);
+  border:1px dashed var(--line); display:flex; align-items:center; justify-content:center;
+  color:var(--muted); font-family:'IBM Plex Sans',sans-serif; font-size:.75rem; text-align:center;
+  margin-bottom:1.1rem;
+}
+
+/* ---------- Form ---------- */
+.form-card{
+  background:var(--paper); border:1px solid var(--line);
+  padding:1.9rem; max-width:520px;
+}
+.field{ margin-bottom:1.15rem; }
+.field label{
+  display:block; font-family:'IBM Plex Sans',sans-serif; font-size:.82rem; font-weight:600;
+  color:var(--muted); margin-bottom:.4rem; letter-spacing:.01em;
+}
+.field input, .field select, .field textarea{
+  width:100%; font-family:'IBM Plex Sans',sans-serif; font-size:.95rem;
+  padding:.7rem .85rem; border-radius:3px; border:1px solid var(--line);
+  background:var(--paper); color:var(--ink);
+}
+.field input:focus, .field select:focus, .field textarea:focus{
+  outline:2px solid var(--accent); outline-offset:1px;
+}
+.field textarea{ resize:vertical; min-height:90px; }
+.form-note{ font-size:.85rem; color:var(--muted); margin-top:1rem; }
+
+/* ---------- Contact info list ---------- */
+.contact-list{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:1.1rem; }
+.contact-list li{ display:flex; gap:.9rem; align-items:flex-start; }
+.contact-list .ico{
+  width:2.3rem; height:2.3rem; border-radius:3px; background:var(--accent-soft); color:var(--accent-ink);
+  display:flex; align-items:center; justify-content:center; flex:none; font-size:1.05rem;
+}
+.contact-list b{ display:block; font-family:'IBM Plex Sans',sans-serif; font-size:.94rem; }
+.contact-list span{ color:var(--muted); font-size:.92rem; }
+
+/* ---------- CTA band ---------- */
+.cta-band{ background:var(--navy); color:var(--cream); text-align:center; padding:3.6rem 0; }
+.cta-band h2{ color:#faf7ef; }
+.cta-band p{ color:var(--cream-muted); max-width:52ch; margin:0 auto 1.7rem; }
+.cta-band .btn-primary{ background:var(--accent); color:#241804; }
+
+/* ---------- Footer ---------- */
+footer{ border-top:1px solid var(--line); padding:2.6rem 0; }
+.footer-inner{
+  display:flex; flex-wrap:wrap; justify-content:space-between; gap:1.6rem;
+}
+.footer-inner .brand{ margin-bottom:.5rem; }
+.footer-col span.lbl{
+  display:block; font-family:'IBM Plex Sans',sans-serif; font-size:.72rem; 
+  letter-spacing:.01em; color:var(--muted); margin-bottom:.65rem; font-weight:600;
+}
+.footer-col a{ display:block; font-size:.89rem; color:var(--ink); text-decoration:none; margin-bottom:.45rem; }
+.footer-col a:hover{ color:var(--accent-ink); }
+.footer-note{ font-family:'IBM Plex Sans',sans-serif; font-size:.78rem; color:var(--muted); margin-top:2.2rem; }
+
+/* ---------- Contact page grid ---------- */
+.contact-grid{ display:grid; grid-template-columns:1.1fr .9fr; gap:2.6rem; align-items:start; }
+@media (max-width:760px){ .contact-grid{ grid-template-columns:1fr; } }
+
+/* ---------- Mobile nav ---------- */
+.nav-toggle{ display:none; background:none; border:1px solid var(--line); border-radius:3px; padding:.4rem .6rem; cursor:pointer; }
+@media (max-width:720px){
+  .nav-toggle{ display:block; }
+  .navlinks{
+    display:none; width:100%; flex-direction:column; align-items:flex-start; gap:1rem;
+    padding-top:1rem; border-top:1px solid var(--line); margin-top:.9rem;
+  }
+  .navlinks.open{ display:flex; }
+  .navlinks a.cta{ align-self:flex-start; }
+}
