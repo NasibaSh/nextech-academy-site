@@ -38,7 +38,19 @@
 
       <div id="form">
         <h2>Müraciət forması</h2>
-        <form class="form-card" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+        <!--
+          Bu form Netlify-ın öz form sistemini işlədir (əlavə heç bir servis lazım deyil,
+          saytla birlikdə pulsuzdur). Netlify build zamanı bu formu avtomatik tanıyır,
+          çünki data-netlify="true" atributu var. Email bildirişini aktivləşdirmək üçün
+          Netlify panelində: Project → Forms → Settings → "Add notification" → "Email
+          notification" seçib öz email-inizi yazın.
+        -->
+        <form class="form-card" name="muraciet" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="muraciet">
+          <p style="display:none;">
+            <label>Bunu boş saxlayın: <input name="bot-field"></label>
+          </p>
           <div class="field">
             <label for="name">Ad Soyad</label>
             <input type="text" id="name" name="name" required>
@@ -93,8 +105,7 @@
             </div>
           </li>
         </ul>
-        <a href="https://wa.me/994107254145?text=Salam%2C%20kurslar%20haqq%C4%B1nda%20m%C9%99lumat%20almaq%20ist%C9%99yir%C9%99m" class="btn btn-whatsapp" style="margin-top:1.6rem; width:100%; text-align:center;" target="_blank" rel="noopener">WhatsApp-da yazın</a>
-        <p class="form-note" style="margin-top:.8rem;">Qeyd: WhatsApp nömrəsi hazırda yer tutucudur — real nömrənizi <code>elaqe.html</code> faylında <code>994000000000</code> yerinə yazın.</p>
+        <a href="https://wa.me/994000000000?text=Salam%2C%20kurslar%20haqq%C4%B1nda%20m%C9%99lumat%20almaq%20ist%C9%99yir%C9%99m" class="btn btn-whatsapp" style="margin-top:1.6rem; width:100%; text-align:center;" target="_blank" rel="noopener">WhatsApp-da yazın</a>
       </div>
 
     </div>
